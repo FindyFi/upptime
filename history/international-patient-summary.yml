@@ -1,7 +1,7 @@
 url: https://ips.digicredential.eu/
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-31T03:14:38.322Z
+status: up
+code: 200
+responseTime: 813
+lastUpdated: 2026-12-31T11:52:40.179Z
 startTime: 2026-08-20T12:51:42.562Z
 generator: Upptime <https://github.com/upptime/upptime>
